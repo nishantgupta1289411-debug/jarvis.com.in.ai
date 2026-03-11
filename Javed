@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J.A.R.V.I.S - AI Interface</title>
+    <!-- Futuristic Font & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Rajdhani:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* CSS Variables for Iron Man Theme */
+        :root {
+            --cyan: #00f3ff;
+            --dark-blue: #020b14;
+            --glass-bg: rgba(2, 11, 20, 0.6);
+            --glass-border: rgba(0, 243, 255, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Rajdhani', sans-serif;
+        }
+
+        body {
+            background-color: var(--dark-blue);
+            color: #fff;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background-image: radial-gradient(circle at center, #05203b 0%, var(--dark-blue) 100%);
+        }
+
+        /* Arc Reactor Background Animation */
+        .bg-reactor {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            border: 2px dashed rgba(0, 243, 255, 0.1);
+            animation: spin 20s linear infinite;
+            z-index: 0;
+            box-shadow: 0 0 50px rgba(0, 243, 255, 0.05);
+        }
+
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+
+        /* Glassmorphism Container */
+        .ai-container {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 900px;
+            height: 90vh;
+            background: var(--glass-bg);
+            backdrop-filter:
